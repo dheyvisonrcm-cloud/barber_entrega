@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nós | Barbearia das Arábias</title>
+    <meta name="theme-color" content="#090b0f">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="topo">
+        <a href="index.html" class="logo">BARBEARIA <span>DAS ARÁBIAS</span></a>
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="menu" aria-label="Navegação principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="sobre.html" class="active">Sobre Nós</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section bg-alt">
+            <div class="section-inner">
+                <p class="eyebrow reveal">Nossa história</p>
+                <h1 class="reveal">Sobre a Barbearia</h1>
+                <div class="ornament reveal" aria-hidden="true"><span></span></div>
+                <p class="about-text reveal">
+                    Localizada no bairro de Santana em Camaragibe, a <strong>Barbearia das Arábias</strong> une tradição,
+                    estilo árabe e atendimento premium. Nosso compromisso é entregar cortes de rei e barba de respeito
+                    em um ambiente pensado para o seu conforto.
+                </p>
+
+                <div class="reveal" style="margin-top: 32px;">
+                    <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1000&q=80" 
+                         alt="Interior da Barbearia das Arábias" 
+                         style="width: 100%; max-height: 360px; object-fit: cover; border-radius: 8px; border: 1px solid rgba(212, 175, 55, 0.25);">
+                </div>
+            </div>
+        </section>
+
+        <section class="perks" aria-label="Diferenciais">
+            <ul>
+                <li>✦ Estilo árabe</li>
+                <li>✦ Atendimento premium</li>
+                <li>✦ Ambiente confortável</li>
+                <li>✦ Em Santana, Camaragibe</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="ornament ornament-sm" aria-hidden="true"><span></span></div>
+        <p class="footer-logo">BARBEARIA <span>DAS ARÁBIAS</span></p>
+        <p>&copy; <span id="ano">2026</span> Barbearia das Arábias - Camaragibe/PE. Todos os direitos reservados.</p>
+        <a href="#topo" class="to-top">Voltar ao topo ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

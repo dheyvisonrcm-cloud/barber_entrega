@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Barbearia das Arábias</title>
+    <meta name="theme-color" content="#090b0f">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="topo">
+        <a href="index.html" class="logo">BARBEARIA <span>DAS ARÁBIAS</span></a>
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="menu" aria-label="Navegação principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="contato.html" class="active">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section">
+            <p class="eyebrow reveal">Venha nos visitar</p>
+            <h1 class="reveal">Contato e Localização</h1>
+            <div class="ornament reveal" aria-hidden="true"><span></span></div>
+
+            <div class="contact-grid">
+                <div class="contact-card reveal">
+                    <h3>📍 Endereço</h3>
+                    <address>Rua Antônio Pereira de Lucena, nº 100<br>Santana, Camaragibe - PE</address>
+                    <a class="btn btn-ghost btn-small"
+                       href="https://www.google.com/maps/search/?api=1&query=Rua+Ant%C3%B4nio+Pereira+de+Lucena+100+Santana+Camaragibe+PE"
+                       target="_blank" rel="noopener noreferrer">Abrir no mapa</a>
+                </div>
+
+                <div class="contact-card reveal">
+                    <h3>🕒 Horários</h3>
+                    <div class="status-slot" data-status></div>
+                    <ul class="hours">
+                        <li data-dia="1"><span>Segunda</span><span>Fechado</span></li>
+                        <li data-dia="2"><span>Terça</span><span>09h às 19h</span></li>
+                        <li data-dia="3"><span>Quarta</span><span>09h às 19h</span></li>
+                        <li data-dia="4"><span>Quinta</span><span>09h às 19h</span></li>
+                        <li data-dia="5"><span>Sexta</span><span>09h às 19h</span></li>
+                        <li data-dia="6"><span>Sábado</span><span>08h às 20h</span></li>
+                        <li data-dia="0"><span>Domingo</span><span>08h às 12h</span></li>
+                    </ul>
+                </div>
+
+                <div class="contact-card reveal">
+                    <h3>📸 Instagram</h3>
+                    <p><a class="insta-link" href="https://instagram.com/barbeariadasarabias_" target="_blank" rel="noopener noreferrer">@barbeariadasarabias_</a></p>
+                    <a class="btn btn-primary btn-small" href="https://instagram.com/barbeariadasarabias_" target="_blank" rel="noopener noreferrer">Chamar no Direct</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="ornament ornament-sm" aria-hidden="true"><span></span></div>
+        <p class="footer-logo">BARBEARIA <span>DAS ARÁBIAS</span></p>
+        <p>&copy; <span id="ano">2026</span> Barbearia das Arábias - Camaragibe/PE. Todos os direitos reservados.</p>
+        <a href="#topo" class="to-top">Voltar ao topo ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
